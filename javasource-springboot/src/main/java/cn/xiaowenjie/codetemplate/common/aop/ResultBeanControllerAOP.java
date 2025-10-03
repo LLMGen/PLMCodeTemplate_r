@@ -1,13 +1,14 @@
 package cn.xiaowenjie.codetemplate.common.aop;
 
 import cn.xiaowenjie.codetemplate.common.beans.ResultBean;
-import javafx.application.Application;
-import javafx.stage.Stage;
+// mannually fixed
+// import javafx.application.Application;
+// import javafx.stage.Stage;
 import org.aspectj.lang.annotation.Aspect;
 import org.aspectj.lang.annotation.Pointcut;
 import org.springframework.stereotype.Component;
-
-import static javafx.application.Application.launch;
+// mannually fixed
+// import static javafx.application.Application.launch;
 
 /**
  * @Description Controller AOP 处理异常并打印调用日志。

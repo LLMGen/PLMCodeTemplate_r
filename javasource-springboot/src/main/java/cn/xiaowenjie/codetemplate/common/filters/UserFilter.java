@@ -49,10 +49,11 @@ public class UserFilter implements Filter {
     private void fillUserInfo(HttpServletRequest request) {
         // 用户信息
         String user = getUserFromSession(request);
-
-        if (user != null) {
-            UserUtil.setUser(user);
-        }
+        
+        // mannually fixed
+        // if (user != null) {
+        //     UserUtil.setUser(user);
+        // }
 
         // 语言信息
         String locale = getLocaleFromCookies(request);
